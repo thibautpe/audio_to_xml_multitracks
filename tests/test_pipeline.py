@@ -128,6 +128,30 @@ def test_midi_to_gp5_roundtrip(tmp_path: Path) -> None:
     assert [n.value for n in notes] == [0, 3]  # E4 à vide puis G4, corde 1
 
 
+def test_snap_to_scale_reduces_dissonance(tmp_path: Path) -> None:
+    import pretty_midi as pm
+
+    from audio2xml.harmony import detect_key, snap_to_scale
+
+    midi = pm.PrettyMIDI(initial_tempo=120.0)
+    instr = pm.Instrument(program=27)
+    for i, pitch in enumerate([57, 60, 64, 61, 62, 64]):  # La mineur + notes étrangères
+        instr.notes.append(pm.Note(velocity=90, pitch=pitch, start=i * 0.5, end=i * 0.5 + 0.45))
+    midi.instruments.append(instr)
+    midi_path = tmp_path / "k.mid"
+    midi.write(str(midi_path))
+
+    tonic = detect_key(midi_path)
+    assert tonic.lower() == "a"
+
+    result = snap_to_scale(midi_path, tonic_name="a")
+    assert result == "a"
+    parsed = pm.PrettyMIDI(str(midi_path))
+    scale_pcs = {9, 11, 0, 2, 4, 5, 7}  # La mineur naturel : A B C D E F G
+    for note in parsed.instruments[0].notes:
+        assert note.pitch % 12 in scale_pcs
+
+
 def test_gp5_chords_on_distinct_strings(tmp_path: Path) -> None:
     import guitarpro
 

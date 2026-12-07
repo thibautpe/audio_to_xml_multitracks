@@ -9,6 +9,7 @@ from pathlib import Path
 from . import ALL_INSTRUMENTS, __version__
 from .drums import drum_hits_to_midi, transcribe_drums
 from .guitarpro import midi_to_gp5
+from .harmony import detect_key, snap_to_scale
 from .notation import drums_to_musicxml, midi_to_musicxml
 from .notes import estimate_tempo, transcribe_to_midi
 from .separation import DEFAULT_MODEL, separate
@@ -36,6 +37,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--midi-only", action="store_true", help="Ne pas générer les MusicXML")
     parser.add_argument(
         "--no-gp5", action="store_true", help="Ne pas générer le fichier Guitar Pro (.gp5)"
+    )
+    parser.add_argument(
+        "--no-key-filter",
+        action="store_true",
+        help="Désactiver le recalage des notes hors gamme (réduit la dissonance)",
     )
     parser.add_argument(
         "-d", "--device", default=None, help="Device Demucs (cpu, cuda...), auto par défaut"
@@ -89,6 +95,8 @@ def main(argv: list[str] | None = None) -> int:
     bpm = estimate_tempo(audio_path)
     print(f"Tempo estimé du morceau : {bpm} bpm")
 
+    melodic_midis: dict[str, Path] = {}
+
     for name in instruments:
         stem = stems.get(name)
         if stem is None:
@@ -103,7 +111,21 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  batterie @ {bpm} bpm ({counts or 'aucune frappe détectée'})")
         else:
             transcribe_to_midi(stem, midi_path, instrument_name=name, bpm=bpm)
+            melodic_midis[name] = midi_path
             print(f"  {bpm} bpm")
+
+    tonic: str | None = None
+    if not args.no_key_filter and melodic_midis:
+        richest = max(melodic_midis.values(), key=lambda p: p.stat().st_size)
+        tonic = detect_key(richest)
+        for midi_path in melodic_midis.values():
+            snap_to_scale(midi_path, tonic_name=tonic)
+        print(f"Tonalité du morceau : {tonic} (notes hors gamme recalées)")
+
+    for name in instruments:
+        midi_path = transcribed_dir / f"{title}_{name}.mid"
+        if not midi_path.exists():
+            continue
         if not args.midi_only:
             xml_path = transcribed_dir / f"{title}_{name}.musicxml"
             if name == "drums":
@@ -114,9 +136,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if not args.midi_only and not args.no_gp5:
         melodic = {
-            name: transcribed_dir / f"{title}_{name}.mid"
-            for name in instruments
-            if name != "drums" and (transcribed_dir / f"{title}_{name}.mid").exists()
+            name: midi_path for name, midi_path in melodic_midis.items() if midi_path.exists()
         }
         if melodic:
             gp5_path = transcribed_dir / f"{title}.gp5"
