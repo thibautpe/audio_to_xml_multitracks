@@ -1,0 +1,59 @@
+"""Transcription mélodique (guitare, piano, basse) avec Basic Pitch."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import librosa
+import numpy as np
+import pretty_midi
+from basic_pitch.inference import predict
+
+DEFAULT_BPM = 120.0
+MIN_BPM = 50.0
+MAX_BPM = 220.0
+
+
+def estimate_tempo(audio_path: Path) -> float:
+    """Estime le tempo d'un extrait audio, avec correction d'erreurs d'octave."""
+    y, sr = librosa.load(str(audio_path), mono=True, sr=22050, duration=180)
+    onset_env = librosa.onset.onset_strength(y=y, sr=sr)
+    tempo = np.atleast_1d(librosa.beat.beat_track(onset_envelope=onset_env, sr=sr)[0])[0]
+    tempo = float(tempo)
+    if np.isnan(tempo) or tempo <= 0:
+        return DEFAULT_BPM
+    while tempo < MIN_BPM:
+        tempo *= 2.0
+    while tempo > MAX_BPM:
+        tempo /= 2.0
+    return round(tempo, 2)
+
+
+def transcribe_to_midi(audio_path: Path, out_midi: Path, bpm: float | None = None) -> float:
+    """Transcrit un stem audio en MIDI polyphonique via Basic Pitch.
+
+    Le tempo estimé est inscrit dans le MIDI pour que la quantification
+    rythmique du MusicXML reflète le morceau. Retourne le BPM utilisé.
+    """
+    audio_path = Path(audio_path)
+    out_midi = Path(out_midi)
+    out_midi.parent.mkdir(parents=True, exist_ok=True)
+
+    if bpm is None:
+        bpm = estimate_tempo(audio_path)
+
+    _, midi_data, _ = predict(str(audio_path))
+    retimed = pretty_midi.PrettyMIDI(initial_tempo=bpm)
+    for instrument in midi_data.instruments:
+        new_instr = pretty_midi.Instrument(
+            program=instrument.program, is_drum=instrument.is_drum, name=instrument.name
+        )
+        for note in instrument.notes:
+            new_instr.notes.append(
+                pretty_midi.Note(
+                    velocity=note.velocity, pitch=note.pitch, start=note.start, end=note.end
+                )
+            )
+        retimed.instruments.append(new_instr)
+    retimed.write(str(out_midi))
+    return bpm

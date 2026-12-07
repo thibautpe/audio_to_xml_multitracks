@@ -1,0 +1,15 @@
+demucs>=4.0
+music21>=9.1
+librosa>=0.10
+resampy>=0.4
+pretty_midi>=0.2.10
+onnxruntime>=1.16
+torchlibrosa>=0.1.0
+mir_eval>=0.7
+soundfile>=0.12
+numpy>=1.24
+pytest>=8.0
+
+# Basic Pitch s'installe à part pour éviter TensorFlow sur Python >= 3.11 :
+#   pip install --no-deps basic-pitch==0.4.0
+# (sur Python 3.10/3.11 on peut faire simplement : pip install "basic-pitch[onnx]>=0.4.0")

@@ -1,0 +1,106 @@
+"""Point d'entrée CLI : audio2xml."""
+
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+from . import ALL_INSTRUMENTS, __version__
+from .drums import drum_hits_to_midi, transcribe_drums
+from .notation import drums_to_musicxml, midi_to_musicxml
+from .notes import estimate_tempo, transcribe_to_midi
+from .separation import DEFAULT_MODEL, separate
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        prog="audio2xml",
+        description="Isole les pistes d'un morceau (guitare, clavier, basse, batterie) "
+        "et transcrit chacune en partition MusicXML (+ MIDI).",
+    )
+    parser.add_argument("audio", type=Path, help="Fichier audio d'entrée (mp3, wav, flac...)")
+    parser.add_argument(
+        "-o", "--output-dir", type=Path, default=Path("output"), help="Dossier de sortie"
+    )
+    parser.add_argument(
+        "-i",
+        "--instruments",
+        type=str,
+        default="all",
+        help="Pistes à transcrire, séparées par des virgules "
+        "(guitar,piano,bass,drums) ou 'all' (défaut)",
+    )
+    parser.add_argument("--stems-only", action="store_true", help="Séparer sans transcrire")
+    parser.add_argument("--midi-only", action="store_true", help="Ne pas générer les MusicXML")
+    parser.add_argument(
+        "-d", "--device", default=None, help="Device Demucs (cpu, cuda...), auto par défaut"
+    )
+    parser.add_argument("--model", default=DEFAULT_MODEL, help="Modèle Demucs")
+    parser.add_argument("--version", action="version", version=__version__)
+    return parser.parse_args(argv)
+
+
+def resolve_instruments(raw: str) -> list[str]:
+    raw = raw.strip().lower()
+    if raw in ("all", "*", ""):
+        return list(ALL_INSTRUMENTS)
+    chosen = [item.strip() for item in raw.split(",") if item.strip()]
+    unknown = [c for c in chosen if c not in ALL_INSTRUMENTS]
+    if unknown:
+        raise SystemExit(
+            f"Instruments inconnus : {', '.join(unknown)}. "
+            f"Choix possibles : {', '.join(ALL_INSTRUMENTS)} (ou 'all')"
+        )
+    return chosen
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = parse_args(argv)
+    audio_path = args.audio
+    if not audio_path.exists():
+        raise SystemExit(f"Fichier introuvable : {audio_path}")
+
+    instruments = resolve_instruments(args.instruments)
+    out_dir = args.output_dir
+    stems_dir = out_dir / "stems"
+    transcribed_dir = out_dir / "sheets"
+    title = audio_path.stem
+
+    print(f"Séparation des pistes de « {audio_path.name} » (modèle {args.model})...")
+    stems = separate(audio_path, stems_dir, model=args.model, device=args.device)
+    print(f"Pistes isolées : {', '.join(sorted(stems))} → {stems_dir}")
+
+    if args.stems_only:
+        return 0
+
+    for name in instruments:
+        stem = stems.get(name)
+        if stem is None:
+            print(f"[!] Piste « {name} » absente de la séparation, ignorée.")
+            continue
+        print(f"Transcription : {name}...")
+        bpm = estimate_tempo(stem)
+        midi_path = transcribed_dir / f"{title}_{name}.mid"
+        if name == "drums":
+            hits = transcribe_drums(stem)
+            drum_hits_to_midi(hits, midi_path, bpm=bpm)
+            counts = ", ".join(f"{k}: {len(v)}" for k, v in hits.items() if v)
+            print(f"  batterie @ {bpm} bpm ({counts or 'aucune frappe détectée'})")
+        else:
+            transcribe_to_midi(stem, midi_path, bpm=bpm)
+            print(f"  {bpm} bpm")
+        if not args.midi_only:
+            xml_path = transcribed_dir / f"{title}_{name}.musicxml"
+            if name == "drums":
+                drums_to_musicxml(midi_path, xml_path, title)
+            else:
+                midi_to_musicxml(midi_path, xml_path, name, title)
+        print(f"  → {midi_path}" + ("" if args.midi_only else f" + {xml_path}"))
+
+    print(f"Terminé. Résultats dans {transcribed_dir.resolve()}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
