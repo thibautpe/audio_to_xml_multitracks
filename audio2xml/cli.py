@@ -40,6 +40,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "-d", "--device", default=None, help="Device Demucs (cpu, cuda...), auto par défaut"
     )
+    parser.add_argument(
+        "--shifts",
+        type=int,
+        default=0,
+        help="Passes décalées de Demucs (0-10) : plus lent, séparation plus propre",
+    )
     parser.add_argument("--model", default=DEFAULT_MODEL, help="Modèle Demucs")
     parser.add_argument("--version", action="version", version=__version__)
     return parser.parse_args(argv)
@@ -72,7 +78,9 @@ def main(argv: list[str] | None = None) -> int:
     title = audio_path.stem
 
     print(f"Séparation des pistes de « {audio_path.name} » (modèle {args.model})...")
-    stems = separate(audio_path, stems_dir, model=args.model, device=args.device)
+    stems = separate(
+        audio_path, stems_dir, model=args.model, device=args.device, shifts=args.shifts
+    )
     print(f"Pistes isolées : {', '.join(sorted(stems))} → {stems_dir}")
 
     if args.stems_only:
@@ -94,7 +102,7 @@ def main(argv: list[str] | None = None) -> int:
             counts = ", ".join(f"{k}: {len(v)}" for k, v in hits.items() if v)
             print(f"  batterie @ {bpm} bpm ({counts or 'aucune frappe détectée'})")
         else:
-            transcribe_to_midi(stem, midi_path, bpm=bpm)
+            transcribe_to_midi(stem, midi_path, instrument_name=name, bpm=bpm)
             print(f"  {bpm} bpm")
         if not args.midi_only:
             xml_path = transcribed_dir / f"{title}_{name}.musicxml"

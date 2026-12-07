@@ -94,9 +94,14 @@ def _measure_count(notes: list[tuple[int, int, int]]) -> int:
     return max(1, int(-(-last // steps_per_measure)))
 
 
-def _pick_string_fret(pitch: int, strings: list[int], fret_count: int) -> tuple[int, int] | None:
+def _pick_string_fret(
+    pitch: int, strings: list[int], fret_count: int, used_strings: set[int] | None = None
+) -> tuple[int, int] | None:
+    used_strings = used_strings or set()
     best: tuple[int, int] | None = None
     for string_number, open_pitch in enumerate(strings, start=1):
+        if string_number in used_strings:
+            continue
         fret = pitch - open_pitch
         if 0 <= fret <= fret_count:
             if best is None or fret < best[0]:
@@ -104,28 +109,48 @@ def _pick_string_fret(pitch: int, strings: list[int], fret_count: int) -> tuple[
     return best
 
 
+def _place_chord(
+    pitches: list[int], strings: list[int], fret_count: int
+) -> list[tuple[int, int]]:
+    """Répartit les notes d'un accord sur des cordes distinctes.
+
+    De la note la plus haute (corde aiguë) vers la plus grave, en minimisant
+    la case. Une note hors manche est transposée d'octave pour tenir.
+    """
+    placements: list[tuple[int, int]] = []
+    used_strings: set[int] = set()
+    for pitch in sorted(pitches, reverse=True):
+        working = pitch
+        for _ in range(4):  # jusqu'à 2 octaves de transposition de secours
+            placement = _pick_string_fret(working, strings, fret_count, used_strings)
+            if placement is not None:
+                placements.append(placement)
+                used_strings.add(placement[1])
+                break
+            working += 12
+    return placements
+
+
 def _fill_measure(
     measure: guitarpro.Measure,
     note_specs: list[tuple[int, int, tuple[int, int] | None]],
     settings: dict,
 ) -> None:
-    """Place les beats d'une mesure : (offset_pas, durée_pas, position corde/case)."""
+    """Place les beats d'une mesure : (offset_pas, durée_pas, positions corde/case)."""
     steps_per_measure = MEASURE_QUARTERS * GRID_STEPS
     voice = measure.voices[0]
-    used_offsets: set[int] = set()
 
-    for offset, steps, placement in note_specs:
+    for offset, steps, placements in note_specs:
         steps = max(1, min(steps, steps_per_measure - offset))
         tick = measure.header.start + offset * TICKS_PER_QUARTER // GRID_STEPS
         beat = guitarpro.Beat(voice, start=tick, duration=_duration_for_steps(steps))
-        if placement is not None:
+        if placements:
             beat.status = guitarpro.BeatStatus.normal
-            fret, string = placement
-            beat.notes.append(guitarpro.Note(beat, value=fret, string=string))
+            for fret, string in placements:
+                beat.notes.append(guitarpro.Note(beat, value=fret, string=string))
         else:
             beat.status = guitarpro.BeatStatus.rest
         voice.beats.append(beat)
-        used_offsets.add(offset)
 
     filled = sum(_steps_of(beat.duration) for beat in voice.beats)
     offset = filled
@@ -159,16 +184,22 @@ def _build_track(
     )
     song.tracks.append(track)
 
-    by_measure: dict[int, list[tuple[int, int, tuple[int, int] | None]]] = {}
+    raw_by_measure: dict[int, dict[int, list[tuple[int, int]]]] = {}
     for start, dur, pitch in notes:
         index = min(start // steps_per_measure, measure_count - 1)
         offset = start - index * steps_per_measure
-        if offset in {o for o, _, _ in by_measure.get(index, [])}:
-            continue
-        placement = _pick_string_fret(pitch, settings["strings"], settings["fret_count"])
-        if placement is None:
-            continue
-        by_measure.setdefault(index, []).append((offset, dur, placement))
+        raw_by_measure.setdefault(index, {}).setdefault(offset, []).append((dur, pitch))
+
+    by_measure: dict[int, list[tuple[int, int, list[tuple[int, int]] | None]]] = {}
+    for index, offsets in raw_by_measure.items():
+        specs = []
+        for offset in sorted(offsets):
+            entries = offsets[offset]
+            dur = max(d for d, _ in entries)
+            pitches = [p for _, p in entries]
+            placements = _place_chord(pitches, settings["strings"], settings["fret_count"])
+            specs.append((offset, dur, placements or None))
+        by_measure[index] = specs
 
     for index in range(measure_count):
         _fill_measure(track.measures[index], by_measure.get(index, []), settings)

@@ -128,6 +128,43 @@ def test_midi_to_gp5_roundtrip(tmp_path: Path) -> None:
     assert [n.value for n in notes] == [0, 3]  # E4 à vide puis G4, corde 1
 
 
+def test_gp5_chords_on_distinct_strings(tmp_path: Path) -> None:
+    import guitarpro
+
+    from audio2xml.guitarpro import midi_to_gp5
+
+    midi = pretty_midi.PrettyMIDI(initial_tempo=120.0)
+    instr = pretty_midi.Instrument(program=27)
+    for pitch in (64, 67, 71):  # E4 + G4 + B4 simultanés
+        instr.notes.append(pretty_midi.Note(velocity=90, pitch=pitch, start=0.0, end=1.0))
+    midi.instruments.append(instr)
+    midi_path = tmp_path / "chord.mid"
+    midi.write(str(midi_path))
+
+    out = midi_to_gp5({"guitar": midi_path}, tmp_path / "chord.gp5", "Chords", 120.0)
+    song = guitarpro.parse(str(out))
+    beats = [b for m in song.tracks[0].measures for v in m.voices for b in v.beats]
+    chord_beats = [b for b in beats if len(b.notes) == 3]
+    assert len(chord_beats) == 1
+    strings = {n.string for n in chord_beats[0].notes}
+    assert len(strings) == 3
+
+
+def test_notes_filter_removes_artifacts(tmp_path: Path) -> None:
+    from audio2xml.notes import _clean_notes
+
+    midi = pretty_midi.PrettyMIDI(initial_tempo=120.0)
+    instr = pretty_midi.Instrument(program=27)
+    instr.notes.append(pretty_midi.Note(velocity=90, pitch=30, start=0.0, end=1.0))  # sous E2
+    instr.notes.append(pretty_midi.Note(velocity=90, pitch=64, start=0.0, end=0.05))  # trop courte
+    instr.notes.append(pretty_midi.Note(velocity=90, pitch=67, start=0.0, end=1.0))  # OK
+    midi.instruments.append(instr)
+
+    cleaned = _clean_notes(midi, (40, 88))
+    kept = [n.pitch for n in cleaned.instruments[0].notes]
+    assert kept == [67]
+
+
 def test_drums_to_musicxml(tmp_path: Path) -> None:
     hits = {"kick": [0.0, 1.0, 2.0, 3.0], "snare": [0.5, 1.5], "hihat": [0.25, 0.75]}
     midi_path = tmp_path / "d.mid"
