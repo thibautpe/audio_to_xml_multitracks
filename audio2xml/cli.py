@@ -74,13 +74,15 @@ def main(argv: list[str] | None = None) -> int:
     if args.stems_only:
         return 0
 
+    bpm = estimate_tempo(audio_path)
+    print(f"Tempo estimé du morceau : {bpm} bpm")
+
     for name in instruments:
         stem = stems.get(name)
         if stem is None:
             print(f"[!] Piste « {name} » absente de la séparation, ignorée.")
             continue
         print(f"Transcription : {name}...")
-        bpm = estimate_tempo(stem)
         midi_path = transcribed_dir / f"{title}_{name}.mid"
         if name == "drums":
             hits = transcribe_drums(stem)
