@@ -17,6 +17,7 @@ dependencies = [
     "librosa>=0.10",
     "numpy>=1.24",
     "soundfile>=0.12",
+    "pyguitarpro>=0.8",
 ]
 
 [project.optional-dependencies]

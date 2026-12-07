@@ -6,7 +6,7 @@ Programme Python qui, à partir d'un fichier audio (mp3, wav, flac…) :
 2. **transcrit** les pistes retenues en notes :
    - guitare, clavier/piano, basse → [Basic Pitch](https://github.com/spotify/basic-pitch) (Spotify),
    - batterie → moteur maison de détection d'attaques par bandes de fréquences (kick / caisse claire / charley) ;
-3. **génère une partition MusicXML par piste** (ouvrable dans Guitar Pro, MuseScore, Finale…) plus un fichier MIDI.
+3. **génère les partitions** : un fichier **Guitar Pro `.gp5`** multi-pistes (guitare et basse en tablature, clavier en portée piano), un `.musicxml` par piste (dont la batterie, ouvrable dans Guitar Pro, MuseScore, Finale…) et un `.mid` par piste.
 
 ## Installation
 
@@ -47,12 +47,17 @@ Résultats :
 sortie/
 ├── stems/htdemucs_6s/mon_morceau/     # wav isolés : guitar.wav, piano.wav, drums.wav…
 └── sheets/
+    ├── mon_morceau.gp5                # Guitar Pro : guitare (tab) + basse (tab) + clavier
     ├── mon_morceau_guitar.musicxml    # partition guitare
     ├── mon_morceau_guitar.mid
     ├── mon_morceau_piano.musicxml     # partition clavier
     ├── mon_morceau_bass.musicxml      # partition basse (clé de fa)
     └── mon_morceau_drums.musicxml     # partition batterie (notation percussive)
 ```
+
+> La batterie n'est pas incluse dans le `.gp5` : le format natif Guitar Pro encode la
+> batterie via une table d'articulations non documentée. Elle est livrée en MusicXML,
+> importable tel quel dans Guitar Pro (`Fichier > Importer`).
 
 ## Qualité attendue et limites
 

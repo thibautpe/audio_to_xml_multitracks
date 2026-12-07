@@ -105,6 +105,29 @@ def test_midi_to_musicxml_honors_tempo(tmp_path: Path) -> None:
     assert abs(note.offset - 1.5) < 0.1  # 1 s à 90 bpm = 1,5 noires
 
 
+def test_midi_to_gp5_roundtrip(tmp_path: Path) -> None:
+    import guitarpro
+
+    from audio2xml.guitarpro import midi_to_gp5
+
+    midi = pretty_midi.PrettyMIDI(initial_tempo=120.0)
+    instr = pretty_midi.Instrument(program=27)
+    instr.notes.append(pretty_midi.Note(velocity=90, pitch=64, start=0.0, end=0.5))
+    instr.notes.append(pretty_midi.Note(velocity=90, pitch=67, start=1.0, end=1.5))
+    midi.instruments.append(instr)
+    midi_path = tmp_path / "g.mid"
+    midi.write(str(midi_path))
+
+    out = midi_to_gp5({"guitar": midi_path}, tmp_path / "g.gp5", "Test", 120.0)
+    song = guitarpro.parse(str(out))
+    assert song.title == "Test"
+    assert song.tempo == 120
+    assert len(song.tracks) == 1
+    notes = [n for m in song.tracks[0].measures for v in m.voices for b in v.beats for n in b.notes]
+    assert len(notes) == 2
+    assert [n.value for n in notes] == [0, 3]  # E4 à vide puis G4, corde 1
+
+
 def test_drums_to_musicxml(tmp_path: Path) -> None:
     hits = {"kick": [0.0, 1.0, 2.0, 3.0], "snare": [0.5, 1.5], "hihat": [0.25, 0.75]}
     midi_path = tmp_path / "d.mid"

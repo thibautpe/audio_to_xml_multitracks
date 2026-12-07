@@ -8,6 +8,7 @@ from pathlib import Path
 
 from . import ALL_INSTRUMENTS, __version__
 from .drums import drum_hits_to_midi, transcribe_drums
+from .guitarpro import midi_to_gp5
 from .notation import drums_to_musicxml, midi_to_musicxml
 from .notes import estimate_tempo, transcribe_to_midi
 from .separation import DEFAULT_MODEL, separate
@@ -33,6 +34,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument("--stems-only", action="store_true", help="Séparer sans transcrire")
     parser.add_argument("--midi-only", action="store_true", help="Ne pas générer les MusicXML")
+    parser.add_argument(
+        "--no-gp5", action="store_true", help="Ne pas générer le fichier Guitar Pro (.gp5)"
+    )
     parser.add_argument(
         "-d", "--device", default=None, help="Device Demucs (cpu, cuda...), auto par défaut"
     )
@@ -99,6 +103,17 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 midi_to_musicxml(midi_path, xml_path, name, title)
         print(f"  → {midi_path}" + ("" if args.midi_only else f" + {xml_path}"))
+
+    if not args.midi_only and not args.no_gp5:
+        melodic = {
+            name: transcribed_dir / f"{title}_{name}.mid"
+            for name in instruments
+            if name != "drums" and (transcribed_dir / f"{title}_{name}.mid").exists()
+        }
+        if melodic:
+            gp5_path = transcribed_dir / f"{title}.gp5"
+            midi_to_gp5(melodic, gp5_path, title, bpm)
+            print(f"Guitar Pro : {gp5_path} (pistes : {', '.join(melodic)})")
 
     print(f"Terminé. Résultats dans {transcribed_dir.resolve()}")
     return 0
