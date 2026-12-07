@@ -22,29 +22,29 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P73dd52ea55a5075c36cee70f89783482">
+    <score-part id="P6b1bf39130ae8f459b0dcb9929a65653">
       <part-name>Electric Bass</part-name>
       <part-abbreviation>Elec b</part-abbreviation>
-      <score-instrument id="I881327a94399e153722da3dac9093f93">
+      <score-instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca">
         <instrument-name>Electric Bass</instrument-name>
         <instrument-abbreviation>Elec b</instrument-abbreviation>
       </score-instrument>
-      <score-instrument id="I48f279e53c06d6ee5cfb2d9861c1ce34">
+      <score-instrument id="I6091f1d58f677071bd587d8302281526">
         <instrument-name>Electric Piano</instrument-name>
         <instrument-abbreviation>E.Pno</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I881327a94399e153722da3dac9093f93">
+      <midi-instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca">
         <midi-channel>1</midi-channel>
         <midi-program>34</midi-program>
       </midi-instrument>
-      <midi-instrument id="I48f279e53c06d6ee5cfb2d9861c1ce34">
+      <midi-instrument id="I6091f1d58f677071bd587d8302281526">
         <midi-channel>2</midi-channel>
         <midi-program>5</midi-program>
       </midi-instrument>
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="P73dd52ea55a5075c36cee70f89783482">
+  <part id="P6b1bf39130ae8f459b0dcb9929a65653">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>
@@ -74,7 +74,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I48f279e53c06d6ee5cfb2d9861c1ce34" />
+        <instrument id="I6091f1d58f677071bd587d8302281526" />
         <type>half</type>
         <notations>
           <tied type="start" />
@@ -88,7 +88,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I48f279e53c06d6ee5cfb2d9861c1ce34" />
+        <instrument id="I6091f1d58f677071bd587d8302281526" />
         <type>half</type>
         <notations>
           <tied type="start" />
@@ -102,7 +102,7 @@
         <duration>10080</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I48f279e53c06d6ee5cfb2d9861c1ce34" />
+        <instrument id="I6091f1d58f677071bd587d8302281526" />
         <type>quarter</type>
         <notations>
           <tied type="stop" />
@@ -118,7 +118,7 @@
         <duration>10080</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I48f279e53c06d6ee5cfb2d9861c1ce34" />
+        <instrument id="I6091f1d58f677071bd587d8302281526" />
         <type>quarter</type>
         <notations>
           <tied type="stop" />
@@ -132,7 +132,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I48f279e53c06d6ee5cfb2d9861c1ce34" />
+        <instrument id="I6091f1d58f677071bd587d8302281526" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -146,7 +146,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I48f279e53c06d6ee5cfb2d9861c1ce34" />
+        <instrument id="I6091f1d58f677071bd587d8302281526" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -170,15 +170,13 @@
       <note dynamics="81.11">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -186,12 +184,11 @@
       <note dynamics="81.11">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -222,15 +219,13 @@
       <note dynamics="91.11">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>30240</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -250,30 +245,27 @@
       </note>
       <note dynamics="114.44">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
       </note>
       <note dynamics="114.44">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -283,13 +275,12 @@
       </note>
       <note dynamics="114.44">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -313,15 +304,13 @@
       </note>
       <note dynamics="60.00">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -352,7 +341,7 @@
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -366,7 +355,7 @@
           <octave>1</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -390,7 +379,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -410,7 +399,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -430,7 +419,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -447,7 +436,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -476,7 +465,7 @@
           <octave>3</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <time-modification>
@@ -518,7 +507,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>eighth</type>
         <dot />
@@ -539,7 +528,7 @@
         </pitch>
         <duration>10920</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>24</actual-notes>
@@ -568,7 +557,7 @@
         </pitch>
         <duration>10920</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>24</actual-notes>
@@ -598,7 +587,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
       </note>
@@ -630,7 +619,7 @@
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -660,7 +649,7 @@
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -722,7 +711,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
       </note>
       <note>
@@ -737,7 +726,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
       </note>
@@ -771,7 +760,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="start" />
@@ -787,7 +776,7 @@
         </pitch>
         <duration>4200</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <time-modification>
           <actual-notes>6</actual-notes>
@@ -827,7 +816,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
       </note>
@@ -886,7 +875,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
       </note>
@@ -934,7 +923,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -953,7 +942,7 @@
         </pitch>
         <duration>26880</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>whole</type>
         <time-modification>
@@ -997,7 +986,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <time-modification>
@@ -1016,7 +1005,7 @@
         </pitch>
         <duration>30240</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
         <dot />
@@ -1036,15 +1025,13 @@
       <note dynamics="64.44">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -1072,15 +1059,13 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -1088,12 +1073,11 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <dot />
@@ -1118,29 +1102,26 @@
       </note>
       <note dynamics="115.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
       </note>
       <note dynamics="115.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -1154,7 +1135,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
       </note>
@@ -1175,16 +1156,14 @@
       </note>
       <note dynamics="52.22">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <dot />
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -1215,7 +1194,7 @@
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -1234,7 +1213,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -1249,7 +1228,7 @@
         <duration>2520</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -1277,7 +1256,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
       </note>
@@ -1303,7 +1282,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -1316,7 +1295,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
       </note>
     </measure>
@@ -1330,7 +1309,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -1345,7 +1324,7 @@
         <duration>10080</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <notations>
           <tied type="stop" />
@@ -1358,7 +1337,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
       </note>
       <note dynamics="101.11">
@@ -1368,7 +1347,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -1412,7 +1391,7 @@
         </pitch>
         <duration>13440</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -1432,7 +1411,7 @@
         </pitch>
         <duration>13440</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -1450,7 +1429,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -1464,7 +1443,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -1482,15 +1461,13 @@
       <note dynamics="71.11">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -1515,15 +1492,13 @@
       </note>
       <note dynamics="58.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -1559,15 +1534,13 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>30240</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>half</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
     </measure>
     <!--========================= Measure 17 =========================-->
@@ -1585,16 +1558,14 @@
       </note>
       <note dynamics="114.44">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>13440</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
-        <accidental>flat</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -1606,13 +1577,12 @@
       </note>
       <note dynamics="114.44">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -1635,15 +1605,13 @@
       </note>
       <note dynamics="55.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -1674,7 +1642,7 @@
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -1688,7 +1656,7 @@
           <octave>1</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -1707,7 +1675,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -1722,7 +1690,7 @@
         <duration>2520</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -1745,7 +1713,7 @@
           <octave>1</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <time-modification>
@@ -1772,7 +1740,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <notations>
@@ -1799,7 +1767,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>eighth</type>
         <dot />
@@ -1825,7 +1793,7 @@
         </pitch>
         <duration>4200</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <time-modification>
           <actual-notes>6</actual-notes>
@@ -1854,7 +1822,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -1876,7 +1844,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
       </note>
       <note>
@@ -1905,7 +1873,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
       </note>
@@ -1934,7 +1902,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
       </note>
@@ -1975,7 +1943,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -1994,7 +1962,7 @@
         </pitch>
         <duration>840</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>32nd</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -2034,7 +2002,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
       </note>
@@ -2058,7 +2026,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -2068,7 +2036,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -2093,7 +2061,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
       </note>
@@ -2104,7 +2072,7 @@
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
       </note>
@@ -2120,7 +2088,7 @@
           <octave>1</octave>
         </pitch>
         <duration>17640</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <dot />
@@ -2144,27 +2112,23 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <chord />
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -2175,29 +2139,25 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>15120</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
       <note>
         <chord />
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>15120</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -2216,15 +2176,13 @@
       </note>
       <note dynamics="45.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -2245,44 +2203,38 @@
       </note>
       <note dynamics="88.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>17640</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
         <dot />
-        <accidental>flat</accidental>
       </note>
       <note>
         <chord />
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>17640</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
         <dot />
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -2301,16 +2253,14 @@
       </note>
       <note dynamics="66.67">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <dot />
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -2340,7 +2290,7 @@
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <accidental>flat</accidental>
@@ -2353,7 +2303,7 @@
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <accidental>flat</accidental>
@@ -2371,7 +2321,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -2393,7 +2343,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <dot />
@@ -2420,7 +2370,7 @@
         </pitch>
         <duration>40320</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -2442,7 +2392,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -2456,7 +2406,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -2476,7 +2426,7 @@
           <octave>3</octave>
         </pitch>
         <duration>17640</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
@@ -2497,7 +2447,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
       </note>
@@ -2513,7 +2463,7 @@
           <octave>3</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
       </note>
@@ -2545,7 +2495,7 @@
           <octave>2</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>quarter</type>
         <time-modification>
@@ -2587,7 +2537,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -2601,7 +2551,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -2614,7 +2564,7 @@
           <octave>2</octave>
         </pitch>
         <duration>17640</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
@@ -2627,7 +2577,7 @@
           <octave>1</octave>
         </pitch>
         <duration>17640</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
@@ -2654,7 +2604,7 @@
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
       </note>
@@ -2688,26 +2638,22 @@
       <note dynamics="63.33">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
       </note>
       <note dynamics="76.67">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -2734,14 +2680,12 @@
       <note dynamics="62.22">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -2757,15 +2701,13 @@
       <note dynamics="82.22">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>16800</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>6</actual-notes>
           <normal-notes>5</normal-notes>
@@ -2781,12 +2723,11 @@
       <note dynamics="82.22">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>840</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>32nd</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -2825,42 +2766,36 @@
       </note>
       <note dynamics="101.11">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>15120</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
-        <accidental>flat</accidental>
       </note>
       <note>
         <chord />
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>15120</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -2885,15 +2820,13 @@
       </note>
       <note dynamics="61.11">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -2929,7 +2862,7 @@
           <octave>1</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <accidental>flat</accidental>
@@ -2942,7 +2875,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <accidental>flat</accidental>
@@ -2965,7 +2898,7 @@
         </pitch>
         <duration>1680</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <time-modification>
@@ -2985,7 +2918,7 @@
         <duration>15120</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
@@ -3016,7 +2949,7 @@
         </pitch>
         <duration>15120</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <dot />
@@ -3035,7 +2968,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -3049,7 +2982,7 @@
         </pitch>
         <duration>35280</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <dot />
         <dot />
@@ -3064,7 +2997,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="start" />
@@ -3077,7 +3010,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -3090,7 +3023,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="start" />
@@ -3106,7 +3039,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -3135,7 +3068,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -3161,7 +3094,7 @@
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
       </note>
@@ -3183,7 +3116,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -3198,7 +3131,7 @@
         <duration>7560</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -3223,7 +3156,7 @@
           <octave>2</octave>
         </pitch>
         <duration>20160</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
       </note>
@@ -3241,7 +3174,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <notations>
@@ -3264,7 +3197,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>16th</type>
       </note>
@@ -3286,7 +3219,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>quarter</type>
         <time-modification>
@@ -3305,7 +3238,7 @@
         </pitch>
         <duration>10920</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>half</type>
         <time-modification>
@@ -3338,7 +3271,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -3351,7 +3284,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -3367,7 +3300,7 @@
           <octave>2</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -3394,7 +3327,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -3414,7 +3347,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -3442,7 +3375,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
       </note>
@@ -3453,7 +3386,7 @@
         </pitch>
         <duration>16800</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
         <time-modification>
@@ -3475,7 +3408,7 @@
         </pitch>
         <duration>3360</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -3503,7 +3436,7 @@
         </pitch>
         <duration>5880</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>12</actual-notes>
@@ -3528,27 +3461,23 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <chord />
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -3573,15 +3502,13 @@
       <note dynamics="65.56">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>23520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>whole</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>12</actual-notes>
           <normal-notes>7</normal-notes>
@@ -3597,12 +3524,11 @@
       <note dynamics="65.56">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>1680</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -3636,29 +3562,26 @@
       </note>
       <note dynamics="103.33">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
       </note>
       <note dynamics="103.33">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -3689,15 +3612,13 @@
       </note>
       <note dynamics="53.33">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -3708,15 +3629,13 @@
       </note>
       <note dynamics="61.11">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -3747,16 +3666,14 @@
       </note>
       <note dynamics="105.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>15120</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>quarter</type>
         <dot />
-        <accidental>flat</accidental>
       </note>
     </measure>
     <!--========================= Measure 38 =========================-->
@@ -3774,7 +3691,7 @@
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <accidental>flat</accidental>
       </note>
@@ -3807,7 +3724,7 @@
         </pitch>
         <duration>13440</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -3830,7 +3747,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -3847,7 +3764,7 @@
         </pitch>
         <duration>9240</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>12</actual-notes>
@@ -3875,7 +3792,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
       </note>
       <note>
@@ -3889,7 +3806,7 @@
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
       </note>
@@ -3922,7 +3839,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
       </note>
       <note>
@@ -3968,7 +3885,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -3979,7 +3896,7 @@
         </pitch>
         <duration>13440</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <time-modification>
@@ -4012,7 +3929,7 @@
         </pitch>
         <duration>23520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>whole</type>
         <time-modification>
@@ -4034,7 +3951,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -4062,7 +3979,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -4089,7 +4006,7 @@
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <time-modification>
@@ -4112,15 +4029,13 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -4133,12 +4048,11 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>6720</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -4153,14 +4067,12 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -4187,14 +4099,12 @@
       <note dynamics="68.89">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -4215,15 +4125,13 @@
       <note dynamics="73.33">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -4234,12 +4142,11 @@
       <note dynamics="73.33">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>3360</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -4277,15 +4184,13 @@
       </note>
       <note dynamics="102.22">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -4300,16 +4205,14 @@
       </note>
       <note dynamics="103.33">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>1680</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -4321,14 +4224,13 @@
       </note>
       <note dynamics="103.33">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10920</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <time-modification>
@@ -4353,15 +4255,13 @@
       </note>
       <note dynamics="54.44">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -4374,13 +4274,12 @@
     <measure implicit="no" number="44">
       <note dynamics="103.33">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>840</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>32nd</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -4420,7 +4319,7 @@
           <octave>2</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <accidental>flat</accidental>
@@ -4438,7 +4337,7 @@
           <octave>1</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <accidental>flat</accidental>
@@ -4460,7 +4359,7 @@
           <octave>2</octave>
         </pitch>
         <duration>13440</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <time-modification>
@@ -4491,7 +4390,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
       </note>
@@ -4524,7 +4423,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>quarter</type>
         <notations>
@@ -4539,7 +4438,7 @@
         <duration>2520</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>16th</type>
         <notations>
@@ -4557,7 +4456,7 @@
         </pitch>
         <duration>15120</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <dot />
         <notations>
@@ -4580,7 +4479,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -4594,7 +4493,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -4614,7 +4513,7 @@
         </pitch>
         <duration>17640</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <dot />
@@ -4644,7 +4543,7 @@
         </pitch>
         <duration>13440</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
         <time-modification>
@@ -4666,7 +4565,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -4680,7 +4579,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -4718,7 +4617,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -4729,7 +4628,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -4744,7 +4643,7 @@
         <duration>2520</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -4768,7 +4667,7 @@
           <octave>3</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <time-modification>
@@ -4801,7 +4700,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
         <notations>
@@ -4823,7 +4722,7 @@
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>eighth</type>
       </note>
@@ -4849,7 +4748,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -4862,7 +4761,7 @@
         </pitch>
         <duration>14280</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>24</actual-notes>
@@ -4893,7 +4792,7 @@
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -4911,7 +4810,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -4925,7 +4824,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -4939,7 +4838,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -4964,7 +4863,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
         <notations>
@@ -4979,7 +4878,7 @@
         <duration>2520</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
         <notations>
@@ -4997,7 +4896,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <notations>
           <tied type="stop" />
@@ -5010,7 +4909,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -5029,14 +4928,12 @@
       <note dynamics="54.44">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -5057,15 +4954,13 @@
       <note dynamics="88.89">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -5088,14 +4983,12 @@
       <note dynamics="70.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -5106,14 +4999,12 @@
       <note dynamics="61.11">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -5127,12 +5018,11 @@
       <note dynamics="88.89">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -5162,14 +5052,12 @@
       </note>
       <note dynamics="57.78">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
-        <accidental>flat</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -5181,38 +5069,32 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <chord />
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
-        <accidental>flat</accidental>
       </note>
       <note dynamics="105.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -5222,13 +5104,12 @@
     <measure implicit="no" number="50">
       <note dynamics="105.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -5250,7 +5131,7 @@
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <accidental>flat</accidental>
@@ -5267,7 +5148,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
       </note>
@@ -5294,7 +5175,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <notations>
@@ -5312,7 +5193,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -5329,7 +5210,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -5350,7 +5231,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
       </note>
@@ -5361,7 +5242,7 @@
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
       </note>
@@ -5371,7 +5252,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -5381,7 +5262,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -5392,7 +5273,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -5420,7 +5301,7 @@
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
       </note>
@@ -5442,7 +5323,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
       </note>
@@ -5468,7 +5349,7 @@
           <octave>3</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>quarter</type>
       </note>
@@ -5489,7 +5370,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -5511,7 +5392,7 @@
           <octave>2</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -5527,7 +5408,7 @@
           <octave>1</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -5542,7 +5423,7 @@
           <octave>4</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -5579,7 +5460,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <notations>
@@ -5594,7 +5475,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <notations>
@@ -5611,7 +5492,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -5625,7 +5506,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -5643,14 +5524,12 @@
       <note dynamics="56.67">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -5661,16 +5540,14 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -5679,16 +5556,14 @@
         <chord />
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -5711,15 +5586,13 @@
       <note dynamics="66.67">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -5733,12 +5606,11 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -5748,12 +5620,11 @@
         <chord />
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -5768,27 +5639,23 @@
       </note>
       <note dynamics="103.33">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
-        <accidental>flat</accidental>
       </note>
       <note dynamics="104.44">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -5798,13 +5665,12 @@
     <measure implicit="no" number="56">
       <note dynamics="104.44">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -5832,7 +5698,7 @@
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -5846,7 +5712,7 @@
           <octave>1</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -5865,7 +5731,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -5901,7 +5767,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <dot />
@@ -5919,7 +5785,7 @@
         </pitch>
         <duration>17640</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <dot />
         <dot />
@@ -5934,7 +5800,7 @@
         </pitch>
         <duration>39480</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <time-modification>
           <actual-notes>48</actual-notes>
@@ -5962,7 +5828,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
       </note>
       <note>
@@ -6004,7 +5870,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -6019,7 +5885,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -6033,7 +5899,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -6048,7 +5914,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -6067,7 +5933,7 @@
           <octave>2</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -6094,7 +5960,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -6121,7 +5987,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
       </note>
@@ -6142,7 +6008,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
       </note>
@@ -6153,7 +6019,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <time-modification>
@@ -6175,7 +6041,7 @@
         </pitch>
         <duration>21000</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <time-modification>
           <actual-notes>48</actual-notes>
@@ -6203,7 +6069,7 @@
         </pitch>
         <duration>840</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>32nd</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -6230,7 +6096,7 @@
           <octave>3</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -6251,7 +6117,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -6262,7 +6128,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -6295,7 +6161,7 @@
         </pitch>
         <duration>16800</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
         <time-modification>
@@ -6317,7 +6183,7 @@
         </pitch>
         <duration>13440</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -6345,7 +6211,7 @@
         </pitch>
         <duration>10920</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>24</actual-notes>
@@ -6374,27 +6240,23 @@
       <note dynamics="75.56">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
       </note>
       <note>
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -6408,15 +6270,13 @@
         <chord />
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -6444,14 +6304,12 @@
       <note dynamics="65.56">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -6475,12 +6333,11 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>8400</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>6</actual-notes>
@@ -6506,12 +6363,11 @@
         <chord />
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>8400</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>6</actual-notes>
@@ -6538,15 +6394,13 @@
       </note>
       <note dynamics="104.44">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -6561,16 +6415,14 @@
       </note>
       <note dynamics="107.78">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>flat</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -6584,14 +6436,13 @@
       </note>
       <note dynamics="107.78">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>1680</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <time-modification>
@@ -6623,16 +6474,14 @@
       </note>
       <note dynamics="60.00">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>16800</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
-        <accidental>flat</accidental>
         <time-modification>
           <actual-notes>6</actual-notes>
           <normal-notes>5</normal-notes>
@@ -6647,13 +6496,12 @@
     <measure implicit="no" number="62">
       <note dynamics="107.78">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>11760</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>12</actual-notes>
@@ -6676,13 +6524,12 @@
       </note>
       <note dynamics="60.00">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>840</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>32nd</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -6715,7 +6562,7 @@
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <accidental>flat</accidental>
@@ -6728,7 +6575,7 @@
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <accidental>flat</accidental>
@@ -6750,7 +6597,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
       </note>
@@ -6772,7 +6619,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <notations>
@@ -6790,7 +6637,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -6807,7 +6654,7 @@
         </pitch>
         <duration>15120</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <dot />
         <notations>
@@ -6834,7 +6681,7 @@
           <octave>2</octave>
         </pitch>
         <duration>16800</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <time-modification>
@@ -6869,7 +6716,7 @@
           <octave>3</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <time-modification>
@@ -6896,7 +6743,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <time-modification>
@@ -6915,7 +6762,7 @@
         </pitch>
         <duration>840</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>32nd</type>
         <time-modification>
@@ -6961,7 +6808,7 @@
         </pitch>
         <duration>15120</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>quarter</type>
         <dot />
@@ -6979,7 +6826,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -7000,7 +6847,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -7016,7 +6863,7 @@
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -7034,7 +6881,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -7063,7 +6910,7 @@
         </pitch>
         <duration>15120</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <dot />
@@ -7081,7 +6928,7 @@
         </pitch>
         <duration>15120</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <dot />
         <notations>
@@ -7095,7 +6942,7 @@
         </pitch>
         <duration>15120</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <dot />
         <notations>
@@ -7120,15 +6967,13 @@
       <note dynamics="60.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -7136,12 +6981,11 @@
       <note dynamics="60.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -7172,16 +7016,14 @@
       <note dynamics="71.11">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>15120</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <dot />
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -7203,15 +7045,13 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -7227,12 +7067,11 @@
       <note dynamics="71.11">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <notations>
           <tied type="stop" />
@@ -7241,12 +7080,11 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>6720</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -7276,14 +7114,12 @@
       </note>
       <note dynamics="105.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
-        <accidental>flat</accidental>
       </note>
       <note>
         <rest />
@@ -7309,15 +7145,13 @@
       </note>
       <note dynamics="112.22">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
-        <accidental>flat</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -7333,13 +7167,12 @@
     <measure implicit="no" number="68">
       <note dynamics="112.22">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>9240</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>12</actual-notes>
@@ -7377,7 +7210,7 @@
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
       </note>
@@ -7393,7 +7226,7 @@
           <octave>2</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <time-modification>
@@ -7421,7 +7254,7 @@
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <accidental>flat</accidental>
@@ -7443,7 +7276,7 @@
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <accidental>flat</accidental>
@@ -7464,7 +7297,7 @@
         </pitch>
         <duration>4200</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <time-modification>
@@ -7485,7 +7318,7 @@
         </pitch>
         <duration>4200</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <time-modification>
@@ -7510,7 +7343,7 @@
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <time-modification>
@@ -7541,7 +7374,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
         <notations>
@@ -7567,7 +7400,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>16th</type>
         <notations>
@@ -7584,7 +7417,7 @@
         </pitch>
         <duration>11760</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>12</actual-notes>
@@ -7614,7 +7447,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -7628,7 +7461,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -7640,7 +7473,7 @@
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
       </note>
       <note dynamics="54.44">
@@ -7649,7 +7482,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
       </note>
       <note dynamics="60.00">
@@ -7658,7 +7491,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
       </note>
     </measure>
@@ -7671,7 +7504,7 @@
         </pitch>
         <duration>60480</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <dot />
         <notations>
@@ -7688,7 +7521,7 @@
         </pitch>
         <duration>40320</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>whole</type>
         <notations>
@@ -7715,7 +7548,7 @@
           <octave>3</octave>
         </pitch>
         <duration>3360</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <time-modification>
@@ -7753,7 +7586,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -7767,7 +7600,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -7796,7 +7629,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -7811,7 +7644,7 @@
         <duration>2520</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
         <notations>
@@ -7841,7 +7674,7 @@
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <dot />
@@ -7862,7 +7695,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -7889,7 +7722,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -7908,7 +7741,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <time-modification>
@@ -7934,15 +7767,13 @@
       <note dynamics="72.22">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -7963,15 +7794,13 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -7982,12 +7811,11 @@
       <note dynamics="80.00">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>15120</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <dot />
         <notations>
@@ -8006,29 +7834,26 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -8040,14 +7865,13 @@
     <measure implicit="no" number="74">
       <note dynamics="108.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8056,13 +7880,12 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -8081,7 +7904,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <notations>
           <tied type="start" />
@@ -8098,7 +7921,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -8116,7 +7939,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -8133,7 +7956,7 @@
         </pitch>
         <duration>15120</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <dot />
         <notations>
@@ -8153,7 +7976,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <notations>
           <tied type="start" />
@@ -8167,7 +7990,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <notations>
           <tied type="start" />
@@ -8183,7 +8006,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8197,7 +8020,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8216,14 +8039,12 @@
       <note dynamics="64.44">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>6720</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -8265,16 +8086,14 @@
       <note dynamics="83.33">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <dot />
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -8285,13 +8104,12 @@
       <note dynamics="83.33">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8301,12 +8119,11 @@
       <note dynamics="83.33">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -8319,15 +8136,13 @@
       </note>
       <note dynamics="110.00">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -8337,13 +8152,12 @@
     <measure implicit="no" number="80">
       <note dynamics="110.00">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>30240</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <dot />
         <notations>
@@ -8367,7 +8181,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <notations>
@@ -8391,7 +8205,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <notations>
@@ -8408,7 +8222,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -8422,7 +8236,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -8436,7 +8250,7 @@
         </pitch>
         <duration>17640</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <dot />
         <dot />
@@ -8454,7 +8268,7 @@
         </pitch>
         <duration>13440</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -8483,7 +8297,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8505,7 +8319,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>half</type>
         <notations>
@@ -8535,7 +8349,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>quarter</type>
         <notations>
@@ -8550,7 +8364,7 @@
         <duration>2520</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
         <notations>
@@ -8568,7 +8382,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -8581,7 +8395,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -8607,7 +8421,7 @@
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -8630,7 +8444,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -8646,7 +8460,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -8669,7 +8483,7 @@
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
       </note>
@@ -8691,7 +8505,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8707,7 +8521,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8721,7 +8535,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -8735,7 +8549,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -8765,16 +8579,14 @@
       <note dynamics="82.22">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -8793,15 +8605,13 @@
       <note dynamics="73.33">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -8812,12 +8622,11 @@
       <note dynamics="82.22">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -8826,12 +8635,11 @@
       <note dynamics="73.33">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8849,16 +8657,14 @@
       </note>
       <note dynamics="110.00">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -8868,14 +8674,13 @@
     <measure implicit="no" number="86">
       <note dynamics="110.00">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8884,13 +8689,12 @@
       </note>
       <note dynamics="110.00">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -8908,7 +8712,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -8926,7 +8730,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -8944,7 +8748,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -8962,7 +8766,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -8976,7 +8780,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -9011,7 +8815,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -9031,7 +8835,7 @@
         </pitch>
         <duration>6720</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -9052,7 +8856,7 @@
         </pitch>
         <duration>23520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <time-modification>
           <actual-notes>12</actual-notes>
@@ -9082,7 +8886,7 @@
         </pitch>
         <duration>23520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <time-modification>
           <actual-notes>12</actual-notes>
@@ -9107,15 +8911,13 @@
       <note dynamics="81.11">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -9137,15 +8939,13 @@
       <note dynamics="87.78">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -9161,12 +8961,11 @@
       <note dynamics="81.11">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -9175,12 +8974,11 @@
       <note dynamics="87.78">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>30240</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <dot />
         <notations>
@@ -9194,15 +8992,13 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -9212,14 +9008,13 @@
     <measure implicit="no" number="92">
       <note dynamics="108.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -9228,13 +9023,12 @@
       </note>
       <note dynamics="108.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -9258,7 +9052,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <notations>
@@ -9286,7 +9080,7 @@
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>eighth</type>
         <time-modification>
@@ -9308,7 +9102,7 @@
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -9322,7 +9116,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -9336,7 +9130,7 @@
         </pitch>
         <duration>10080</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <notations>
           <tied type="start" />
@@ -9350,7 +9144,7 @@
         <duration>2520</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -9368,7 +9162,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -9383,7 +9177,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -9400,7 +9194,7 @@
         </pitch>
         <duration>30240</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <dot />
         <notations>
@@ -9415,7 +9209,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -9430,7 +9224,7 @@
         <duration>10080</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>quarter</type>
         <notations>
           <tied type="stop" />
@@ -9444,7 +9238,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="stop" />
@@ -9479,7 +9273,7 @@
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -9499,7 +9293,7 @@
         </pitch>
         <duration>3360</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -9520,7 +9314,7 @@
         </pitch>
         <duration>26880</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -9550,7 +9344,7 @@
         </pitch>
         <duration>26880</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -9576,15 +9370,13 @@
       <note dynamics="76.67">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -9604,15 +9396,13 @@
       <note dynamics="82.22">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
-        <accidental>sharp</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -9623,12 +9413,11 @@
       <note dynamics="76.67">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -9638,12 +9427,11 @@
       <note dynamics="82.22">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>30240</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <dot />
         <notations>
@@ -9664,16 +9452,14 @@
       </note>
       <note dynamics="58.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -9692,16 +9478,14 @@
       </note>
       <note dynamics="112.22">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -9711,13 +9495,12 @@
     <measure implicit="no" number="98">
       <note dynamics="58.89">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>3</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -9726,13 +9509,12 @@
       </note>
       <note dynamics="112.22">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>35280</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <dot />
         <dot />
@@ -9752,7 +9534,7 @@
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>16th</type>
         <notations>
           <tied type="start" />
@@ -9769,7 +9551,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -9787,7 +9569,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -9805,7 +9587,7 @@
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -9819,7 +9601,7 @@
         </pitch>
         <duration>5040</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <notations>
           <tied type="stop" />
@@ -9840,7 +9622,7 @@
           <octave>1</octave>
         </pitch>
         <duration>30240</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <dot />
       </note>
@@ -9851,7 +9633,7 @@
           <octave>2</octave>
         </pitch>
         <duration>30240</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <dot />
       </note>
@@ -9866,15 +9648,13 @@
       <note dynamics="75.56">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -9885,16 +9665,14 @@
       </note>
       <note dynamics="105.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>2520</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>16th</type>
-        <accidental>flat</accidental>
         <notations>
           <tied type="start" />
         </notations>
@@ -9905,15 +9683,13 @@
       <note dynamics="84.44">
         <pitch>
           <step>G</step>
-          <alter>1</alter>
           <octave>1</octave>
         </pitch>
         <duration>30240</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>half</type>
         <dot />
-        <accidental>sharp</accidental>
       </note>
       <note>
         <rest />
@@ -9926,14 +9702,13 @@
     <measure implicit="no" number="104">
       <note dynamics="105.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>20160</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <notations>
           <tied type="stop" />
@@ -9942,13 +9717,12 @@
       </note>
       <note dynamics="105.56">
         <pitch>
-          <step>E</step>
-          <alter>-1</alter>
+          <step>D</step>
           <octave>2</octave>
         </pitch>
         <duration>7560</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -9975,7 +9749,7 @@
           <octave>1</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <accidental>flat</accidental>
@@ -9988,7 +9762,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
         <accidental>flat</accidental>
@@ -9999,7 +9773,7 @@
           <octave>2</octave>
         </pitch>
         <duration>10080</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>quarter</type>
       </note>
@@ -10015,7 +9789,7 @@
           <octave>3</octave>
         </pitch>
         <duration>5040</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
       </note>
@@ -10032,7 +9806,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>1</voice>
         <type>eighth</type>
         <dot />
@@ -10055,7 +9829,7 @@
           <octave>3</octave>
         </pitch>
         <duration>2520</duration>
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>2</voice>
         <type>16th</type>
       </note>
@@ -10088,7 +9862,7 @@
         </pitch>
         <duration>30240</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <voice>3</voice>
         <type>half</type>
         <dot />
@@ -10107,7 +9881,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -10121,7 +9895,7 @@
         </pitch>
         <duration>26880</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <time-modification>
           <actual-notes>3</actual-notes>
@@ -10150,7 +9924,7 @@
         </pitch>
         <duration>7560</duration>
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>eighth</type>
         <dot />
         <notations>
@@ -10168,7 +9942,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -10183,7 +9957,7 @@
         <duration>40320</duration>
         <tie type="stop" />
         <tie type="start" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -10200,7 +9974,7 @@
         </pitch>
         <duration>40320</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>whole</type>
         <notations>
           <tied type="stop" />
@@ -10213,7 +9987,7 @@
         </pitch>
         <duration>35280</duration>
         <tie type="stop" />
-        <instrument id="I881327a94399e153722da3dac9093f93" />
+        <instrument id="I0c46a65912a1a1c476255f3bb7d7d2ca" />
         <type>half</type>
         <dot />
         <dot />
